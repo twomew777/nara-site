@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Nara Studio</title>
+<meta name="description" content="Nara Studio is an independent London app studio. Our first app is Chardi Kala, empowering affirmations in Punjabi.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8cdbd">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f8cdbd'/%3E%3Ccircle cx='16' cy='17' r='8' fill='%23ee6a4d'/%3E%3Cpath d='M0 21c8-4 20-3 32 1v10H0z' fill='%23422d57'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Noto+Serif+Gurmukhi:wght@500&family=Tenor+Sans&display=swap">
+<style>
+/* One sky: dawn for the studio, night for Chardi Kala. Same in both themes. */
+:root{color-scheme:light;--dawn:#f8cdbd;--plum:#2f1f45;--night:#2a1c42;--deep:#1d1331;--pale:#f6e6e4;--moon:#f5dfae}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--pale);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font:400 clamp(29px,3.2vw,40px)/1.14 "Tenor Sans",Optima,Georgia,serif;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:3px}
+.in{width:min(1020px,100% - 40px);margin-inline:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:relative;background:linear-gradient(#f3b7b4,var(--dawn) 45%,#fbdcc4);color:var(--plum);min-height:min(820px,100svh);display:flex;flex-direction:column;overflow:hidden}
+.top nav{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:22px}
+.name{font:400 20px/1 "Tenor Sans",Optima,serif;text-decoration:none;padding-block:12px}
+.links{display:flex;gap:26px}.links a{padding-block:10px;text-decoration:none}.links a:hover{text-decoration:underline}
+.say{position:relative;z-index:1;padding-top:clamp(28px,7vh,84px);padding-bottom:300px}
+.say p{max-width:35em;margin-top:14px;font-size:17px}
+.sky{position:absolute;inset:auto 0 -1px;width:100%;height:min(62%,520px);display:block}
+@media(max-width:600px){.links{gap:18px;font-size:16px}.say{padding-bottom:270px}.sky{height:300px}}
+</style>
+<header class="top">
+  <svg class="sky" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f58a63"/><stop offset="1" stop-color="#ea5a4a"/></linearGradient>
+      <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3a893"/><stop offset="1" stop-color="#b8708c"/></linearGradient>
+    </defs>
+    <circle cx="905" cy="215" r="112" fill="url(#sun)"/>
+    <path d="M0 262C150 214 250 196 390 236S640 292 780 250s250-66 390-28 190 28 270 8v300H0z" fill="#e39a9b"/>
+    <path d="M0 262C150 214 250 196 390 236c50 14 95 28 140 33-150-10-330 2-530 40z" fill="#eaaba5"/>
+    <path d="M0 322c220-46 400-30 620-6s480 10 820-34v240H0z" fill="#c67d90"/>
+    <path d="M0 352c300-14 560 2 800 0s440-16 640-8v176H0z" fill="url(#lake)"/>
+    <g fill="#f8b79a"><path d="M822 362h166c-20 6-146 6-166 0zM846 382h124c-14 6-110 6-124 0zM800 405h196c-20 7-172 7-196 0zM862 430h98c-12 6-86 6-98 0z"/></g>
+    <path d="M0 402c170-52 330-46 500-4s300 66 470 70 330-40 470-88v140H0z" fill="#6d4470"/>
+    <path d="M0 402c170-52 330-46 500-4 60 15 110 28 160 39-210-36-430-34-660 15z" fill="#815079"/>
+    <path d="M0 474c240-34 470-20 700 6s500 8 740-30v80H0z" fill="#2a1c42"/>
+    <g fill="#2a1c42"><path d="M178 470c-3-40-2-64 0-92 3 30 5 58 6 92z"/><ellipse cx="180" cy="352" rx="33" ry="56"/><path d="M252 472c-2-28-1-44 0-64 3 20 4 42 5 64z"/><ellipse cx="253" cy="394" rx="22" ry="38"/></g>
+    <path d="M190 300c18 14 25 34 23 58-2 20-10 38-21 48 8-34 9-72-2-106z" fill="#4b3059"/>
+  </svg>
+  <nav class="in" aria-label="Main"><a class="name" href="#top">Nara Studio</a><span class="links"><a href="#chardi-kala">Chardi Kala</a><a href="work.html">Work with us</a></span></nav>
+  <div class="in say" id="top">
+    <h1>Apps that move you.</h1>
+    <p>Nara Studio is an independent London studio. We create our own products, and work with people who have an idea worth building.</p>
+  </div>
+</header>
+
+<main>
+<style>
+.app{background:linear-gradient(var(--night),var(--deep));padding-block:clamp(44px,6vw,80px)}
+.app .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:48px clamp(44px,8vw,120px);align-items:center}
+.txt p{max-width:32em;margin-top:14px}.txt .soon{margin-top:24px;font-weight:600;color:var(--moon);font-size:16px}
+.txt .tell{margin-top:6px}.txt ul{margin:20px 0 0;padding:0;list-style:none;max-width:32em}.txt li{padding-block:10px;border-top:1px solid #ffffff2e}.txt li:last-child{border-bottom:1px solid #ffffff2e}
+.phone{width:250px;margin:0 auto;position:relative}
+.phone figure,.phone{margin-block:0}
+.glass{position:relative;height:508px;border-radius:40px;border:8px solid #0c0718;outline:1.5px solid #6f5c8c;overflow:hidden;background:linear-gradient(#141036,#33295f 62%,#6b4a7e)}
+.glass svg{position:absolute;inset:0;width:100%;height:100%}
+.aff{position:absolute;inset:194px 14px auto;text-align:center;color:#fdf3e2}
+.aff b{display:block;font:500 23px/1.5 "Noto Serif Gurmukhi","Gurmukhi MN",serif}
+.aff i{display:block;font-style:normal;margin-top:9px;color:var(--moon);font-size:14px;line-height:1.4}
+.aff span{display:block;margin-top:6px;font-size:13.5px;line-height:1.4}
+figcaption{margin-top:16px;text-align:center;font-size:14px;color:#cdbdd6}
+@media(max-width:820px){.app .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="app" id="chardi-kala"><div class="in">
+  <figure class="phone">
+    <div class="glass">
+      <svg viewBox="0 0 272 572" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><radialGradient id="halo"><stop stop-color="#f5dfae" stop-opacity=".5"/><stop offset="1" stop-color="#f5dfae" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="136" cy="128" r="104" fill="url(#halo)"/><circle cx="136" cy="128" r="43" fill="#f7e6bd"/><path d="M136 85a43 43 0 1 1-30 74 46 46 0 0 0 30-74z" fill="#ecd39a"/>
+        <g fill="#fff"><circle cx="38" cy="70" r="1.4"/><circle cx="66" cy="142" r="1"/><circle cx="224" cy="66" r="1.5"/><circle cx="240" cy="156" r="1"/><circle cx="30" cy="186" r="1.2"/><circle cx="206" cy="188" r="1"/></g>
+        <path d="M0 470c60-28 130-24 180-6s70 10 92 0v108H0z" fill="#3b2a5c"/><path d="M0 506c80-22 170-14 272 6v60H0z" fill="#1a112e"/>
+        <g fill="#1a112e"><ellipse cx="42" cy="462" rx="14" ry="30"/><path d="M40 480h4v34h-4z"/><ellipse cx="68" cy="480" rx="9" ry="19"/><path d="M66 490h4v24h-4z"/></g>
+        <path d="M136 548c-19-13-15-27-6-27 4 0 6 4 6 6 0-2 2-6 6-6 9 0 13 14-6 27z" fill="none" stroke="#f5dfae" stroke-width="1.6"/>
+      </svg>
+      <div class="aff"><b lang="pa">ਮੈਂ ਜਿਵੇਂ ਦੀ ਹਾਂ,<br>ਵਧੀਆ ਹਾਂ</b><i>Main jive di haan, vadhia haan</i><span>I am enough exactly as I am</span></div>
+    </div>
+    <figcaption>An early look at the app</figcaption>
+  </figure>
+  <div class="txt">
+    <h2>Chardi Kala: change the conversation in your head</h2>
+    <p>Chardi kala is a Sikh principle: an ever-rising energy of the spirit. It is courage, resilience and inner power, and you can train it like any other strength.</p>
+    <p>Our first app turns that practice into a daily pattern interrupt. One powerful line in Punjabi, right when your mind is on autopilot.</p>
+    <ul>
+      <li>Original affirmations in Gurmukhi, with the pronunciation and the meaning in English</li>
+      <li>Masculine or feminine wording, so it speaks as you</li>
+      <li>Arrives at the moments you choose, to break the loop</li>
+      <li>Keep the lines that land, and pass them on</li>
+    </ul>
+    <p class="soon">Coming soon to iPhone</p>
+    <p class="tell">Want to know when it launches? <a href="mailto:hello@thenarastudio.com?subject=Tell%20me%20when%20Chardi%20Kala%20launches">Email us</a> and we'll tell you.</p>
+  </div>
+</div></section>
+
+</main>
+<style>
+footer{background:var(--deep);color:#d6c8dd;font-size:14px;padding-block:26px 34px;border-top:1px solid #ffffff1f}
+footer p+p{margin-top:4px}footer a{color:var(--pale)}
+</style>
+<footer><div class="in">
+  <p><a href="mailto:hello@thenarastudio.com">hello@thenarastudio.com</a></p>
+  <p>© 2026 Nara Studio Ltd. Registered in England and Wales, company number 17621880.</p>
+  <p>Registered office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ.</p>
+</div></footer>
+</body>
+</html>
