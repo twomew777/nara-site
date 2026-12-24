@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thenarastudio.com/sitemap.xml
